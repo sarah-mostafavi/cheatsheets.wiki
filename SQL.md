@@ -1,4 +1,4 @@
-TERADATA
+TERADATA-ASTER
 Table
 
 look at the whole table:
