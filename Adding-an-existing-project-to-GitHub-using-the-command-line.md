@@ -1,4 +1,4 @@
-Git add.
+Git add .
 
 git status
 
