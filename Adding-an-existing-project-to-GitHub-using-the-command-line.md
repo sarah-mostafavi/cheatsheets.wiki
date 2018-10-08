@@ -1,6 +1,9 @@
 Git add.
+
 git status
+
 git push
+
 git push <file name>
 
 
