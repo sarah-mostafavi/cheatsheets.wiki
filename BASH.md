@@ -17,4 +17,4 @@ https://www.linuxjournal.com/content/understanding-bash-elements-programming
 
 
 
-`?` : At any point in a Bash session, this variable contains the return value of the last executed command. (0 means success, any other value is failure)
+`?` : At any point in a Bash session, this variable contains the return value of the last executed command. (0 means success, any other value is failure) `$ echo $?`
