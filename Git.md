@@ -15,7 +15,13 @@ $ git status
 
 $ git push
 
-$ git push <file name>
+$ git push file_name
+
+$ git commit -m
+
+$ git commit -A
+
+[git commit commands](https://git-scm.com/docs/git-commit)
 
 
 (it'll ask for user pass which is your github user pass. it might not work first couple of times!)
