@@ -10,4 +10,4 @@
 
 - [Git](https://github.com/sarah-mostafavi/cheatsheets/wiki/Git)
 
--
+- [Linux](https://github.com/sarah-mostafavi/cheatsheets/wiki/Linux)
