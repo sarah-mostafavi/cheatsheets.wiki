@@ -2,6 +2,8 @@ Good article to start knowing about BASH:
 
 https://www.linuxjournal.com/content/understanding-bash-elements-programming
 
+A cheatsheet [website](https://devhints.io/).
+
 `Type`: The Bash command `type `indicates whether the command in front of is a builtin or not
 
     `$ type echo`
