@@ -9,9 +9,9 @@
 
 `Type`: The Bash command `type `indicates whether the command in front of is a builtin or not
 
-    `$ type echo`
+    $ type echo
 
-    `echo is a shell builtin`
+    echo is a shell builtin
 
 
 [`ls -al`](https://unix.stackexchange.com/questions/103114/what-do-the-fields-in-ls-al-output-mean) 
