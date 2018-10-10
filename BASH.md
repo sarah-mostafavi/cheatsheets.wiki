@@ -23,3 +23,11 @@
 
 
 `?` : At any point in a Bash session, this variable contains the return value of the last executed command. (0 means success, any other value is failure) `$ echo $?`
+
+
+
+`/bin/sh` : the standard location for Bourne shell on just about every Unix system.
+
+`#` : comment
+
+`#!` : exception for the very first line. This is a special directive which Unix treats specially. It means that even if you are using csh, ksh, or anything else as your interactive shell, that what follows should be interpreted by the Bourne shell. `#!/bin/sh`
