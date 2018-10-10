@@ -3,6 +3,7 @@
 * A Shell [Tutorial](https://www.shellscript.sh/index.html)
 
 * A cheatsheet [website](https://devhints.io/).
+* Information about [Linux](http://www.linfo.org/).
 
 
 
