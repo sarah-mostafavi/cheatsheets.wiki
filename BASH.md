@@ -31,3 +31,25 @@
 `#` : comment
 
 `#!` : exception for the very first line. This is a special directive which Unix treats specially. It means that even if you are using csh, ksh, or anything else as your interactive shell, that what follows should be interpreted by the Bourne shell. `#!/bin/sh`
+
+
+`top`
+
+
+`ln -s /mnt/c/Users/@@@/Documents`
+`ls -a`
+`ls -l`
+`ls -al`
+`ls -alt`
+
+`alias`
+
+``nano .bashrc``
+
+``sudo apt-get``
+
+``../``
+
+
+`history`
+
