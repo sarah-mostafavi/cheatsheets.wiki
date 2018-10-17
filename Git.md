@@ -16,8 +16,10 @@ $ git status
 $ git push
 
 $ git push file_name
+$ git push origin master
 
-$ git commit -m
+$ git commit -m 'a comment about what it is'
+
 
 $ git commit -A
 
