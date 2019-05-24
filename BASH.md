@@ -75,6 +75,16 @@ type `:x` to save
 
 `$ ls -l`
 
+look/edit queries:
+vim query.hql  
+:x   
+:i   
+
+rename: 
+mv @@@t.txt ./A/@@@.txt  
+mv a b  
+
+
 the file is not executable.
 
 you have to make it executable using `$ chmod +x bash01.sh` or `$ chmod u+x bash01.sh` depending on your use.
