@@ -17,7 +17,7 @@ $ git push origin master
 $ git commit -m 'a comment about what it is'   
 $ git commit -A  
 
-
+-----
 $ git add .  
 $ git status  
 $ git commit -m 'a comment about what it is'
