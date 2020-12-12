@@ -9,13 +9,19 @@ look [here](https://github.com/desktop/desktop/issues/2789).
 
 ### Adding an existing project to GitHub cmd
 
-$ git add .  
+$ cd "the path you want to clone the repo"
+$ git clone git@gitlab.... (clone with ssh path)  
+or  
+$ git clone --branch f/v2 git@gitlab...  
 $ git status  
+$ git diff  
+$ git add .  
+$ git checkout -b f/v1 # to create a different branch
 $ git push  
-$ git push file_name  
-$ git push origin master  
 $ git commit -m 'a comment about what it is'   
-$ git commit -A  
+$ git push -u origin f/v1    
+or  
+$ git push origin master  
 
 -----
 $ git add .  
