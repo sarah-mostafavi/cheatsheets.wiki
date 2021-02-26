@@ -18,10 +18,8 @@ $ git diff
 $ git add .  
 $ git checkout -b f/v1 # to create a different branch
 $ git push  
-$ git commit -m 'a comment about what it is'   
-$ git push -u origin f/v1    
-or  
-$ git push origin master  
+$ "git commit -m "message" "or "git commit to open it in an editor"
+$ "git push -u origin f/v1" or "git push -u origin master" 
 
 -----
 $ git add .  
